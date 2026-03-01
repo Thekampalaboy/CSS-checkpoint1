@@ -1,0 +1,51 @@
+body{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family:"Roboto";
+
+}
+
+.container {
+background: linear-gradient( to right, pink, white);
+
+ 
+}
+.divnav {
+margin: 0 auto;
+    padding-top: 20px;
+}
+
+.navbar{
+display:flex;
+justify-content: space-around;
+line-height: 1.5px;
+color: antiquewhite;
+border: 3px solid;
+}
+
+#about {
+text-align: center;
+color: aqua;
+}
+
+#images{
+    justify-content: center;
+    margin: 30px 230px;
+    object-fit: contain;
+}
+
+section {
+text-align: center;
+font-weight: bolder;
+
+}
+
+footer {
+margin-top: 50px;
+text-align: center;
+
+
+
+}
+
